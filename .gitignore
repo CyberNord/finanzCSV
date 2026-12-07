@@ -1,0 +1,22 @@
+# Bank data
+*.csv
+*.CSV
+*.ofx
+*.qif
+*.xlsx
+*.xls
+/data/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local configuration
+.env
+.env.*
