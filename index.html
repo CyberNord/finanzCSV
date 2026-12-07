@@ -11,29 +11,125 @@
     </head>
 
     <body>
-        <header>
-            <h1>finanzCSV</h1>
-            <p>Lokales Finanz-Dashboard</p>
-        </header>
+        <div class="app-layout">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="brand">
+                    <h1>finanz<span>CSV</span></h1>
+                    <p>Personal Finance</p>
+                </div>
 
-        <main>
-            <section id="csv-import">
-                <h2>CSV-Import</h2>
-                <input type="file" id="csv-file" accept=".csv" />
-                <p id="import-status">Keine Datei ausgewählt.</p>
-            </section>
+                <nav class="navigation" aria-label="Hauptnavigation">
+                    <p class="nav-heading">Finanzen</p>
 
-            <section id="dashboard">
-                <h2>Finanzübersicht</h2>
-            </section>
+                    <button class="nav-item active" data-page="dashboard">Übersicht</button>
+                    <button class="nav-item" data-page="transactions">Buchungen</button>
+                    <button class="nav-item" data-page="categories">Kategorien</button>
+                    <button class="nav-item" data-page="recurring">Fixkosten</button>
+                    <button class="nav-item" data-page="analytics">Analyse</button>
 
-            <section id="transactions">
-                <h2>Buchungen</h2>
-            </section>
-        </main>
+                    <p class="nav-heading">Verwaltung</p>
 
-        <footer>
-            <p>finanzCSV | Lokale Datenverarbeitung</p>
-        </footer>
+                    <button class="nav-item" data-page="import">CSV-Import</button>
+                    <button class="nav-item" data-page="database">Datenbank</button>
+                    <button class="nav-item" data-page="settings">Einstellungen</button>
+                </nav>
+
+                <div class="sidebar-footer">
+                    <span class="status-dot"></span>
+                    Lokale Datenverarbeitung
+                </div>
+            </aside>
+
+            <!-- Main content -->
+            <main class="main-content">
+                <header class="topbar">
+                    <h2 id="page-title">Übersicht</h2>
+
+                    <div class="topbar-status">
+                        <span class="badge badge-warning">Testdaten</span>
+                        <span class="badge badge-success">Lokal</span>
+                    </div>
+                </header>
+
+                <!-- Dashboard -->
+                <section class="page active" id="dashboard">
+                    <h2>Finanzübersicht</h2>
+                    <p class="subtitle">Deine Finanzen auf einen Blick</p>
+
+                    <div class="stats-grid">
+                        <article class="stat-card">
+                            <p>Einnahmen</p>
+                            <h3 id="total-income" class="positive">0,00 €</h3>
+                        </article>
+
+                        <article class="stat-card">
+                            <p>Ausgaben</p>
+                            <h3 id="total-expenses" class="negative">0,00 €</h3>
+                        </article>
+
+                        <article class="stat-card">
+                            <p>Überschuss</p>
+                            <h3 id="total-balance">0,00 €</h3>
+                        </article>
+
+                        <article class="stat-card">
+                            <p>Sparquote</p>
+                            <h3 id="savings-rate">0,00 %</h3>
+                        </article>
+                    </div>
+
+                    <div class="dashboard-grid">
+                        <article class="panel">
+                            <h3>Finanzentwicklung</h3>
+                            <div class="placeholder">Diagramm folgt</div>
+                        </article>
+
+                        <article class="panel">
+                            <h3>Ausgaben nach Kategorie</h3>
+                            <div class="placeholder">Diagramm folgt</div>
+                        </article>
+
+                        <article class="panel full-width">
+                            <h3>Letzte Buchungen</h3>
+                            <div class="placeholder">Noch keine Buchungen</div>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="page" id="transactions">
+                    <h2>Buchungen</h2>
+                    <p class="subtitle">Alle gespeicherten Transaktionen</p>
+                </section>
+
+                <section class="page" id="categories">
+                    <h2>Kategorien</h2>
+                </section>
+
+                <section class="page" id="recurring">
+                    <h2>Fixkosten</h2>
+                </section>
+
+                <section class="page" id="analytics">
+                    <h2>Analyse</h2>
+                </section>
+
+                <section class="page" id="import">
+                    <h2>CSV-Import</h2>
+                    <article class="panel">
+                        <input type="file" id="csv-file" accept=".csv" />
+                        <p id="import-status">Keine Datei ausgewählt.</p>
+                    </article>
+                </section>
+
+                <section class="page" id="database">
+                    <h2>Datenbank</h2>
+                </section>
+
+                <section class="page" id="settings">
+                    <h2>Einstellungen</h2>
+                </section>
+            </main>
+        </div>
     </body>
 </html>
